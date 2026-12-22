@@ -1,0 +1,7 @@
+pip install -r requirements.txt
+cat << 'EOF' > .gitignore
+.venv/
+__pycache__/
+*.pyc
+data/*.csv
+EOF
